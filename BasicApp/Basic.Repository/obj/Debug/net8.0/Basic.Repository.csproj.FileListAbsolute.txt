@@ -1,0 +1,17 @@
+C:\Users\Serviiionpc01\source\repos\BasicApp\Basic.Repository\bin\Debug\net8.0\Basic.Repository.deps.json
+C:\Users\Serviiionpc01\source\repos\BasicApp\Basic.Repository\bin\Debug\net8.0\Basic.Repository.dll
+C:\Users\Serviiionpc01\source\repos\BasicApp\Basic.Repository\bin\Debug\net8.0\Basic.Repository.pdb
+C:\Users\Serviiionpc01\source\repos\BasicApp\Basic.Repository\bin\Debug\net8.0\Shared.Contracts.dll
+C:\Users\Serviiionpc01\source\repos\BasicApp\Basic.Repository\bin\Debug\net8.0\Shared.Contracts.pdb
+C:\Users\Serviiionpc01\source\repos\BasicApp\Basic.Repository\obj\Debug\net8.0\Basic.Repository.csproj.AssemblyReference.cache
+C:\Users\Serviiionpc01\source\repos\BasicApp\Basic.Repository\obj\Debug\net8.0\Basic.Repository.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Serviiionpc01\source\repos\BasicApp\Basic.Repository\obj\Debug\net8.0\Basic.Repository.AssemblyInfoInputs.cache
+C:\Users\Serviiionpc01\source\repos\BasicApp\Basic.Repository\obj\Debug\net8.0\Basic.Repository.AssemblyInfo.cs
+C:\Users\Serviiionpc01\source\repos\BasicApp\Basic.Repository\obj\Debug\net8.0\Basic.Repository.csproj.CoreCompileInputs.cache
+C:\Users\Serviiionpc01\source\repos\BasicApp\Basic.Repository\obj\Debug\net8.0\Basic.Re.77E69052.Up2Date
+C:\Users\Serviiionpc01\source\repos\BasicApp\Basic.Repository\obj\Debug\net8.0\Basic.Repository.dll
+C:\Users\Serviiionpc01\source\repos\BasicApp\Basic.Repository\obj\Debug\net8.0\refint\Basic.Repository.dll
+C:\Users\Serviiionpc01\source\repos\BasicApp\Basic.Repository\obj\Debug\net8.0\Basic.Repository.pdb
+C:\Users\Serviiionpc01\source\repos\BasicApp\Basic.Repository\obj\Debug\net8.0\ref\Basic.Repository.dll
+C:\Users\Serviiionpc01\source\repos\BasicApp\Basic.Repository\bin\Debug\net8.0\Basic.Repository.runtimeconfig.json
+C:\Users\Serviiionpc01\source\repos\BasicApp\Basic.Repository\obj\Debug\net8.0\Basic.Repository.genruntimeconfig.cache

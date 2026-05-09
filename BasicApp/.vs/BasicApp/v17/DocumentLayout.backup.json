@@ -1,0 +1,213 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Projects\\Projects\\BasicApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2EC579D2-D96E-4013-8FD0-EA7965CCC6BB}|Basic.Repository\\Basic.Repository.csproj|d:\\projects\\projects\\basicapp\\basic.repository\\basicrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EC579D2-D96E-4013-8FD0-EA7965CCC6BB}|Basic.Repository\\Basic.Repository.csproj|solutionrelative:basic.repository\\basicrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822E443B-8D1D-4A4E-923F-5F9934836DE2}|Basic.Business\\Basic.Business.csproj|d:\\projects\\projects\\basicapp\\basic.business\\basicmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{822E443B-8D1D-4A4E-923F-5F9934836DE2}|Basic.Business\\Basic.Business.csproj|solutionrelative:basic.business\\basicmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BCA6515-4BDE-4C47-A2F4-68C7C8D14F97}|Basic.Api\\Basic.Api.csproj|d:\\projects\\projects\\basicapp\\basic.api\\controllers\\basiccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BCA6515-4BDE-4C47-A2F4-68C7C8D14F97}|Basic.Api\\Basic.Api.csproj|solutionrelative:basic.api\\controllers\\basiccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822E443B-8D1D-4A4E-923F-5F9934836DE2}|Basic.Business\\Basic.Business.csproj|d:\\projects\\projects\\basicapp\\basic.business\\ibasicmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{822E443B-8D1D-4A4E-923F-5F9934836DE2}|Basic.Business\\Basic.Business.csproj|solutionrelative:basic.business\\ibasicmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EC579D2-D96E-4013-8FD0-EA7965CCC6BB}|Basic.Repository\\Basic.Repository.csproj|d:\\projects\\projects\\basicapp\\basic.repository\\ibasicrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EC579D2-D96E-4013-8FD0-EA7965CCC6BB}|Basic.Repository\\Basic.Repository.csproj|solutionrelative:basic.repository\\ibasicrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57976A99-DDEF-438D-AE50-3A2CA8D2673B}|Shared.Contracts\\Shared.Contracts.csproj|d:\\projects\\projects\\basicapp\\shared.contracts\\basic\\messagecontracts\\response\\getindustrytyperesponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57976A99-DDEF-438D-AE50-3A2CA8D2673B}|Shared.Contracts\\Shared.Contracts.csproj|solutionrelative:shared.contracts\\basic\\messagecontracts\\response\\getindustrytyperesponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57976A99-DDEF-438D-AE50-3A2CA8D2673B}|Shared.Contracts\\Shared.Contracts.csproj|d:\\projects\\projects\\basicapp\\shared.contracts\\basic\\models\\industrytype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57976A99-DDEF-438D-AE50-3A2CA8D2673B}|Shared.Contracts\\Shared.Contracts.csproj|solutionrelative:shared.contracts\\basic\\models\\industrytype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BCA6515-4BDE-4C47-A2F4-68C7C8D14F97}|Basic.Api\\Basic.Api.csproj|d:\\projects\\projects\\basicapp\\basic.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5BCA6515-4BDE-4C47-A2F4-68C7C8D14F97}|Basic.Api\\Basic.Api.csproj|solutionrelative:basic.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EC579D2-D96E-4013-8FD0-EA7965CCC6BB}|Basic.Repository\\Basic.Repository.csproj|d:\\projects\\projects\\basicapp\\basic.repository\\dappercolumnmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EC579D2-D96E-4013-8FD0-EA7965CCC6BB}|Basic.Repository\\Basic.Repository.csproj|solutionrelative:basic.repository\\dappercolumnmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EC579D2-D96E-4013-8FD0-EA7965CCC6BB}|Basic.Repository\\Basic.Repository.csproj|d:\\projects\\projects\\basicapp\\basic.repository\\basicdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EC579D2-D96E-4013-8FD0-EA7965CCC6BB}|Basic.Repository\\Basic.Repository.csproj|solutionrelative:basic.repository\\basicdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EC579D2-D96E-4013-8FD0-EA7965CCC6BB}|Basic.Repository\\Basic.Repository.csproj|d:\\projects\\projects\\basicapp\\basic.repository\\dappercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EC579D2-D96E-4013-8FD0-EA7965CCC6BB}|Basic.Repository\\Basic.Repository.csproj|solutionrelative:basic.repository\\dappercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BCA6515-4BDE-4C47-A2F4-68C7C8D14F97}|Basic.Api\\Basic.Api.csproj|d:\\projects\\projects\\basicapp\\basic.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BCA6515-4BDE-4C47-A2F4-68C7C8D14F97}|Basic.Api\\Basic.Api.csproj|solutionrelative:basic.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Projects\\Projects\\BasicApp\\Basic.Api\\Program.cs",
+              "RelativeDocumentMoniker": "Basic.Api\\Program.cs",
+              "ToolTip": "D:\\Projects\\Projects\\BasicApp\\Basic.Api\\Program.cs",
+              "RelativeToolTip": "Basic.Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T08:29:39.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DapperContext.cs",
+              "DocumentMoniker": "D:\\Projects\\Projects\\BasicApp\\Basic.Repository\\DapperContext.cs",
+              "RelativeDocumentMoniker": "Basic.Repository\\DapperContext.cs",
+              "ToolTip": "D:\\Projects\\Projects\\BasicApp\\Basic.Repository\\DapperContext.cs",
+              "RelativeToolTip": "Basic.Repository\\DapperContext.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAIwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T08:26:47.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BasicDbContext.cs",
+              "DocumentMoniker": "D:\\Projects\\Projects\\BasicApp\\Basic.Repository\\BasicDbContext.cs",
+              "RelativeDocumentMoniker": "Basic.Repository\\BasicDbContext.cs",
+              "ToolTip": "D:\\Projects\\Projects\\BasicApp\\Basic.Repository\\BasicDbContext.cs",
+              "RelativeToolTip": "Basic.Repository\\BasicDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T15:31:56.204Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GetIndustryTypeResponse.cs",
+              "DocumentMoniker": "D:\\Projects\\Projects\\BasicApp\\Shared.Contracts\\Basic\\MessageContracts\\Response\\GetIndustryTypeResponse.cs",
+              "RelativeDocumentMoniker": "Shared.Contracts\\Basic\\MessageContracts\\Response\\GetIndustryTypeResponse.cs",
+              "ToolTip": "D:\\Projects\\Projects\\BasicApp\\Shared.Contracts\\Basic\\MessageContracts\\Response\\GetIndustryTypeResponse.cs",
+              "RelativeToolTip": "Shared.Contracts\\Basic\\MessageContracts\\Response\\GetIndustryTypeResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T15:02:00.639Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IndustryType.cs",
+              "DocumentMoniker": "D:\\Projects\\Projects\\BasicApp\\Shared.Contracts\\Basic\\Models\\IndustryType.cs",
+              "RelativeDocumentMoniker": "Shared.Contracts\\Basic\\Models\\IndustryType.cs",
+              "ToolTip": "D:\\Projects\\Projects\\BasicApp\\Shared.Contracts\\Basic\\Models\\IndustryType.cs",
+              "RelativeToolTip": "Shared.Contracts\\Basic\\Models\\IndustryType.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAgwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T15:00:14.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IBasicRepository.cs",
+              "DocumentMoniker": "D:\\Projects\\Projects\\BasicApp\\Basic.Repository\\IBasicRepository.cs",
+              "RelativeDocumentMoniker": "Basic.Repository\\IBasicRepository.cs",
+              "ToolTip": "D:\\Projects\\Projects\\BasicApp\\Basic.Repository\\IBasicRepository.cs",
+              "RelativeToolTip": "Basic.Repository\\IBasicRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T14:56:43.618Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BasicRepository.cs",
+              "DocumentMoniker": "D:\\Projects\\Projects\\BasicApp\\Basic.Repository\\BasicRepository.cs",
+              "RelativeDocumentMoniker": "Basic.Repository\\BasicRepository.cs",
+              "ToolTip": "D:\\Projects\\Projects\\BasicApp\\Basic.Repository\\BasicRepository.cs",
+              "RelativeToolTip": "Basic.Repository\\BasicRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T14:56:00.896Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Projects\\Projects\\BasicApp\\Basic.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "Basic.Api\\appsettings.json",
+              "ToolTip": "D:\\Projects\\Projects\\BasicApp\\Basic.Api\\appsettings.json",
+              "RelativeToolTip": "Basic.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-26T09:33:06.318Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DapperColumnMapper.cs",
+              "DocumentMoniker": "D:\\Projects\\Projects\\BasicApp\\Basic.Repository\\DapperColumnMapper.cs",
+              "RelativeDocumentMoniker": "Basic.Repository\\DapperColumnMapper.cs",
+              "ToolTip": "D:\\Projects\\Projects\\BasicApp\\Basic.Repository\\DapperColumnMapper.cs",
+              "RelativeToolTip": "Basic.Repository\\DapperColumnMapper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T10:47:31.636Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IBasicManager.cs",
+              "DocumentMoniker": "D:\\Projects\\Projects\\BasicApp\\Basic.Business\\IBasicManager.cs",
+              "RelativeDocumentMoniker": "Basic.Business\\IBasicManager.cs",
+              "ToolTip": "D:\\Projects\\Projects\\BasicApp\\Basic.Business\\IBasicManager.cs",
+              "RelativeToolTip": "Basic.Business\\IBasicManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T14:53:59.276Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BasicManager.cs",
+              "DocumentMoniker": "D:\\Projects\\Projects\\BasicApp\\Basic.Business\\BasicManager.cs",
+              "RelativeDocumentMoniker": "Basic.Business\\BasicManager.cs",
+              "ToolTip": "D:\\Projects\\Projects\\BasicApp\\Basic.Business\\BasicManager.cs",
+              "RelativeToolTip": "Basic.Business\\BasicManager.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAD4vx0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T14:51:10.991Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BasicController.cs",
+              "DocumentMoniker": "D:\\Projects\\Projects\\BasicApp\\Basic.Api\\Controllers\\BasicController.cs",
+              "RelativeDocumentMoniker": "Basic.Api\\Controllers\\BasicController.cs",
+              "ToolTip": "D:\\Projects\\Projects\\BasicApp\\Basic.Api\\Controllers\\BasicController.cs",
+              "RelativeToolTip": "Basic.Api\\Controllers\\BasicController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAYwB0AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T14:50:46.176Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

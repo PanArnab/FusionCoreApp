@@ -1,0 +1,17 @@
+C:\Users\Serviiionpc01\source\repos\BasicApp\Basic.Business\bin\Debug\net8.0\Basic.Business.deps.json
+C:\Users\Serviiionpc01\source\repos\BasicApp\Basic.Business\bin\Debug\net8.0\Basic.Business.dll
+C:\Users\Serviiionpc01\source\repos\BasicApp\Basic.Business\bin\Debug\net8.0\Basic.Business.pdb
+C:\Users\Serviiionpc01\source\repos\BasicApp\Basic.Business\bin\Debug\net8.0\Basic.Repository.dll
+C:\Users\Serviiionpc01\source\repos\BasicApp\Basic.Business\bin\Debug\net8.0\Shared.Contracts.dll
+C:\Users\Serviiionpc01\source\repos\BasicApp\Basic.Business\bin\Debug\net8.0\Basic.Repository.pdb
+C:\Users\Serviiionpc01\source\repos\BasicApp\Basic.Business\bin\Debug\net8.0\Shared.Contracts.pdb
+C:\Users\Serviiionpc01\source\repos\BasicApp\Basic.Business\obj\Debug\net8.0\Basic.Business.csproj.AssemblyReference.cache
+C:\Users\Serviiionpc01\source\repos\BasicApp\Basic.Business\obj\Debug\net8.0\Basic.Business.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Serviiionpc01\source\repos\BasicApp\Basic.Business\obj\Debug\net8.0\Basic.Business.AssemblyInfoInputs.cache
+C:\Users\Serviiionpc01\source\repos\BasicApp\Basic.Business\obj\Debug\net8.0\Basic.Business.AssemblyInfo.cs
+C:\Users\Serviiionpc01\source\repos\BasicApp\Basic.Business\obj\Debug\net8.0\Basic.Business.csproj.CoreCompileInputs.cache
+C:\Users\Serviiionpc01\source\repos\BasicApp\Basic.Business\obj\Debug\net8.0\Basic.Bu.006B960D.Up2Date
+C:\Users\Serviiionpc01\source\repos\BasicApp\Basic.Business\obj\Debug\net8.0\Basic.Business.dll
+C:\Users\Serviiionpc01\source\repos\BasicApp\Basic.Business\obj\Debug\net8.0\refint\Basic.Business.dll
+C:\Users\Serviiionpc01\source\repos\BasicApp\Basic.Business\obj\Debug\net8.0\Basic.Business.pdb
+C:\Users\Serviiionpc01\source\repos\BasicApp\Basic.Business\obj\Debug\net8.0\ref\Basic.Business.dll
